@@ -1,0 +1,10 @@
+tensorflow>=2.16
+keras>=3.3
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+plotly>=5.20
+kaleido>=0.2.1
+pillow>=10.0
+jupyter
+ipykernel
